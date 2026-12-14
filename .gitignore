@@ -1,0 +1,12 @@
+# Obsidian local settings and deleted notes
+/.obsidian/
+/.trash/
+
+# Unpublished drafts and original sources
+/drafts/
+/raw/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
